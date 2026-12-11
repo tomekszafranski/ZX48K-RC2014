@@ -81,7 +81,7 @@ Example of Speccy CPLD module (sorry, run out of speakers) with CPU/ROM/RAM modu
 
 ## Step Four: Everything else
 
-To get even more out of your new ZX Spectrum, sound/joystick would be needed and maybe floppy/Gotek drive? You have edge connector at your disposal so you can use external interfaces but why not to build a dedicated modules? More on this later :-)
+To get even more out of your new ZX Spectrum, sound/joystick would be needed and maybe floppy/Gotek drive? You have edge connector at your disposal so you can use external interfaces but why not to build a dedicated modules? More on this soon :-)
 
 ## Remarks
 
