@@ -122,8 +122,7 @@ Happy to inform that project was recognized in RC2014 Community Newsletter!
 <img width="2400" height="2200" alt="mycollages-2026-12-18_19-00-05" src="https://github.com/user-attachments/assets/79708a34-2f27-4b62-a257-2b6deb4d22bd" />
 
 Have fun!
-
-<img width="1800" height="1610" alt="mycollages-2026-12-18_19-00-05 — kopia 2" src="https://github.com/user-attachments/assets/78079e78-92c2-48fd-be19-7254dee6c406" />
+<img width="1000" height="894" alt="mycollages-2026-12-18_19-00-05 — kopia2" src="https://github.com/user-attachments/assets/231c96e4-a0dd-4782-b31b-72d67240a63b" />
 
 
 Tomek
