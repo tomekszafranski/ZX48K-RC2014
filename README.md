@@ -117,11 +117,9 @@ Steps to program device are the following: click _Hardware Setup_ button and cho
 
 ## Update: October 2026
 
-Happy to inform that project was recognized in RC2014 Newsletter!
+Happy to inform that project was recognized in RC2014 Community Newsletter!
 
 <img width="2400" height="2200" alt="mycollages-2026-12-18_19-00-05" src="https://github.com/user-attachments/assets/79708a34-2f27-4b62-a257-2b6deb4d22bd" />
-
-
 
 Have fun!
 
