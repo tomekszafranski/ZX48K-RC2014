@@ -115,10 +115,11 @@ CPLD version of Speccy module uses Altera MAX EPM7128SLI84-10 chip available (at
 
 Steps to program device are the following: click _Hardware Setup_ button and choose your download cable (you might need some magic here to make chinesse clon to show up), click _Add File_ button and select your _*.pof_ file, check the _Program/Configure_ box next to the file name, then click _Start_ button to initiate the transfer.
 
-## Update: Oct 2026
+## Update: October 2026
 
-Happy to inform that project got appreciated in October Issue of RC2013 Newsletter!
-<img width="2400" height="2200" alt="mycollages-2026-12-18_19-00-05" src="https://github.com/user-attachments/assets/79708a34-2f27-4b62-a257-2b6deb4d22bd" />
+Happy to inform that project got appreciated in October Issue of RC2014 Newsletter!
+
+<img width="1200" height="1100" alt="mycollages-2026-12-18_19-00-05" src="https://github.com/user-attachments/assets/79708a34-2f27-4b62-a257-2b6deb4d22bd" />
 
 
 Have fun!
