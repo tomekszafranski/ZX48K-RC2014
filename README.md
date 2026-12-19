@@ -117,7 +117,7 @@ Steps to program device are the following: click _Hardware Setup_ button and cho
 
 ## Update: October 2026
 
-Happy to inform that project was recognized in RC2014 Community Newsletter!
+Happy to inform that project was recognized in RC2014 Community Newsletter! Thank you!
 
 <img width="2400" height="2146" alt="newsletter" src="https://github.com/user-attachments/assets/0689d59d-a8bb-4a7e-800f-86421d337f4e" />
 
